@@ -19,5 +19,39 @@
         <button id="hangButton">Leave me a trinket!</button>
         <button id="cancelButton" class="outline" hidden>cancel :[</button>
 
+    <dialog id="writeBox">
+        <form id="form">
+            <h2>Write me something^^</h2>
+
+            <p>Pick a trinket:))</p>
+            <div id="picker">
+                <label><input type="radio" name="trinket" value="trinky1.png" checked><img src="trinky1.png" alt="trinket 1"></label>
+                <label><input type="radio" name="trinket" value="trinky2.png" checked><img src="trinky2.png" alt="trinket 2"></label>
+                <label><input type="radio" name="trinket" value="trinky3.png" checked><img src="trinky3.png" alt="trinket 3"></label>
+            </div>
+
+            <label for="nameInput">Your name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+
+            <label for="messageInput">Your message</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+
+            <p class="note">Everyone who visits this page can read your message btw!:]</p>
+
+            <button type="submit"> Hang the trinket on the tree^^</button>
+            <button type="button" id="formCancel" class="outline">Cancel</button>
+        </form>
+    </dialog>
+
+    <dialog id="readBox">
+        <img id="readGift" alt="" width="80">
+        <p id="readMessage"></p>
+        <p id="readName" class="note"></p>
+        <button id="closeButton" class="outline">close</button>
+    </dialog>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
     </body>
 </html>
